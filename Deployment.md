@@ -1,6 +1,3 @@
-
----
-
 ## Vercel 배포 + Ollama 연결 (ngrok)
 
 Vercel에 배포된 환경에서 로컬 Ollama 서버를 사용하려면 ngrok으로 외부 터널을 열어야 합니다.
